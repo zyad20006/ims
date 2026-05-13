@@ -1,0 +1,336 @@
+
+
+/* container */
+.dashboard_content_main{
+    padding: 20px;
+}
+
+/* title */
+.section_header{
+    font-size: 20px;
+    color: #f685a1;
+    border-bottom: 1px solid #9a9a9a;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    background-color: transparent;
+
+}
+
+
+/* layout */
+.row{
+        width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 15px;
+    margin-right: 15px;
+    gap: 20px;
+}
+
+.column{
+    padding: 10px;
+    width: 100%;
+}
+
+/* widths */
+.column-5{
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.column-7{
+    width: 100%;
+    background-color: #ffffff;
+}
+
+/* form */
+.appform{
+    width: 100%;
+    border: 1px solid #cecfd0;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #f4f6f9;
+    box-sizing: border-box;
+}
+
+.appform label{
+    font-weight: bold;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.appFormInContainer{
+    margin-bottom: 15px;
+}
+
+.appFormIn{
+    width: 100%;
+    height: 35px;
+    border: 1px solid #d6d7da;
+    border-radius: 5px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.appBtn{
+    background-color: #f685a1;
+    border: 1px solid #f685a1;
+    color: #fff;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+/* response */
+.responseMessage{
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.responseMessage_error{
+    background-color: rgba(221, 9, 9, 0.1);
+    padding: 10px;
+}
+
+.responseMessage_success{
+    background-color: rgba(0, 128, 0, 0.1);
+    padding: 10px;
+}
+.users table, th, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+
+
+}
+table{
+    width: 100%;
+}
+table th{
+    font-size: 12px;
+    text-transform: uppercase;
+    text-align: center;
+    background-color: #f4f4f6f9;
+
+
+    padding: 15px;
+}
+table td{
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+.Dbtn{
+
+ display: inline-block;
+  background-color: #e74c3c; 
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+  margin: 2px 2px;
+
+}
+.Dbtn:hover{
+     background: linear-gradient(135deg, #ff1a1a, #922b21);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2); 
+}
+.Ebtn{
+ display: inline-block;
+  background-color: #3498db; /* أزرق */
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+.Ebtn:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+.Ebtn:active {
+  transform: scale(0.95);
+}
+  
+#orderProductLists{
+margin-top: 30px;
+}
+.productNameSelect{
+    font-size: 15px;
+    border: none;
+    background:#fafafa ;
+    padding:3px 17px ;
+    border:1px solid #b0b0b0;
+    border-radius: 2px;
+}
+.orderProductRow{
+    padding: 6px;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 25px;
+
+}
+.polist{
+    margin-bottom:25px ;
+    padding: 15px;
+    border-bottom: solid 1px #d1d1d1;
+    border-radius: 5px;
+    background: #fbfbfb;
+}
+.polist p{
+font-weight: bold;
+text-transform: uppercase;
+color: #d55f7d;
+font-size: 16px;
+}
+.polist table td , .polist table{
+border: none;
+border-bottom: 1px solid green;
+}
+.polist table td {
+    padding: 13px 14px;
+    font-size: 13px;
+}
+.polist table th{
+padding: 20px 10px;}
+.poOrderUpdateBtnContainer{
+    margin-top: 20px;
+}
+.updatePoBtn{
+    color: #f685a1;
+    background-color: #fff;
+    border: 1px solid #f685a1;
+}
+.updatePoBtn:hover{
+    background-color:#f685a1 ;
+    color: white;
+}
+ 
+@media screen and (max-width: 768px) {
+ 
+    .row {
+        margin-left: 8px;
+        margin-right: 8px;
+        gap: 12px;
+    }
+ 
+    .column-5,
+    .column-7 {
+        width: 100%;
+    }
+ 
+    .appform {
+        padding: 12px;
+    }
+ 
+    .section_header {
+        font-size: 17px;
+    }
+ 
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+ 
+    table th {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+ 
+    table td {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+ 
+    .Dbtn, .Ebtn {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+ 
+    .productImages {
+        width: 60px;
+        height: 60px;
+    }
+ 
+    .polist {
+        padding: 10px;
+    }
+ 
+    .polist p {
+        font-size: 14px;
+    }
+ 
+    .polist table td {
+        padding: 8px 8px;
+    }
+}
+ 
+@media screen and (max-width: 480px) {
+ 
+    .row {
+        margin-left: 4px;
+        margin-right: 4px;
+        gap: 8px;
+    }
+ 
+    .dashboard_content_main {
+        padding: 10px;
+    }
+ 
+    .section_header {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+ 
+    .appform {
+        padding: 10px;
+    }
+ 
+    .appFormIn {
+        height: 38px;
+        font-size: 14px;
+    }
+ 
+    .appBtn {
+        padding: 10px 12px;
+        font-size: 14px;
+        width: 100%;
+    }
+ 
+    .productImages {
+        width: 45px;
+        height: 45px;
+    }
+ 
+    .Dbtn, .Ebtn {
+        padding: 5px 6px;
+        font-size: 11px;
+        display: block;
+        margin: 3px 0;
+        text-align: center;
+    }
+ 
+    .productNameSelect {
+        font-size: 13px;
+        padding: 3px 8px;
+    }
+ 
+    .orderProductBtn {
+        font-size: 13px;
+    }
+ 
+    .polist table {
+        display: block;
+        overflow-x: auto;
+    }
+ 
+    .responseMessage {
+        font-size: 15px;
+    }
+}
